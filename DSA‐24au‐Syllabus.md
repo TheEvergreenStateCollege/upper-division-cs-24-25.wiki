@@ -115,6 +115,9 @@ math), Digital Equipment Corp (designing architecture for the Alpha
 </svg>
 <span class="screenreader-only">Links to an external site.</span></span></a><br></span></li>
 <li><span>Cracking the Coding Interview – 189 programming questions and solutions, Gayle Laakmann McDowell, 6th edition (CCI)<br><span class="a-size-base a-color-base a-text-bold">ISBN-13:</span> <span class="a-size-base a-color-base">978-0984782857</span> </span></li>
+<li> Parallel Computing for Beginners by Joel C. Adams, Richard A. Brown, Suzanne J. Matthews, and Elizabeth Shoop
+ [https://www.learnpdc.org/PDCBeginners/index.htmlLinks to an external site.](https://www.learnpdc.org/PDCBeginners/index.html)
+</li>
 </ul>
 <p><span>Optional</span></p>
 <ul>
@@ -394,7 +397,7 @@ Lab
  
 	
 
-ChangeMaker
+
 
 Lab
 	
@@ -412,8 +415,7 @@ Required
     Cracking the Coding Interview – 189 programming questions and solutions, Gayle Laakmann McDowell, 6th edition (CCI)
     ISBN-13: 978-0984782857 
 
-    
-Parallel Computing for Beginners by Joel C. Adams, Richard A. Brown, Suzanne J. Matthews, and Elizabeth Shoop
+    Parallel Computing for Beginners by Joel C. Adams, Richard A. Brown, Suzanne J. Matthews, and Elizabeth Shoop
  [https://www.learnpdc.org/PDCBeginners/index.htmlLinks to an external site.](https://www.learnpdc.org/PDCBeginners/index.html)
 
 Optional
