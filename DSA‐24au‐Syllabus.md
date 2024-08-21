@@ -412,6 +412,10 @@ Required
     Cracking the Coding Interview – 189 programming questions and solutions, Gayle Laakmann McDowell, 6th edition (CCI)
     ISBN-13: 978-0984782857 
 
+    
+Parallel Computing for Beginners by Joel C. Adams, Richard A. Brown, Suzanne J. Matthews, and Elizabeth Shoop
+ [https://www.learnpdc.org/PDCBeginners/index.htmlLinks to an external site.](https://www.learnpdc.org/PDCBeginners/index.html)
+
 Optional
 
     Data Structures and Algorithms in Java, 3rd edition, by Mark Allen Weiss 
