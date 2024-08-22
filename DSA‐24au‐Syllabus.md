@@ -100,8 +100,8 @@ math), Digital Equipment Corp (designing architecture for the Alpha
 -- | -- | -- | -- | -- | --
 10-12 | Data Structures (Evans 2617) | Systems and Teams (Evans 2617) |   | Data Structures (Evans 2617) |  
 12-1 |   | Forest Walk |   | break | tutoring
-1-3 | Cracking the Coding Interview/ Software Engineering (Evans 2617) | ChangeMaker Lab Sem2 C4105 |   | ChangeMaker Lab Sem2 C4105 |  
-3-5 |   | ChangeMaker Lab |   | ChangeMaker Lab |  
+1-3 | Cracking the Coding Interview/ Software Engineering (Evans 2617) |  |   |  |  
+3-5 |   |PDC Evans 2617  |   |PDC  |  
 
 
 <p> </p>
